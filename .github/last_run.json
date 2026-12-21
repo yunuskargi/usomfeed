@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-07T00:47:37Z",
-  "domains": 483247,
-  "domains_critical": 104227,
-  "ips": 17076,
-  "ips_global": 41717
+  "last_run": "2026-12-21T01:42:14Z",
+  "domains": 486897,
+  "domains_critical": 104469,
+  "ips": 19171,
+  "ips_global": 48682
 }
